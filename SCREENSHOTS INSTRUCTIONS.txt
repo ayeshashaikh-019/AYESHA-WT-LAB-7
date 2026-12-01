@@ -1,0 +1,35 @@
+SCREENSHOT & EXECUTION EVIDENCE INSTRUCTIONS
+•	Screenshots must be captured from your own running application in Google Chrome or Firefox using VS Code and Live Server.
+•	Every screenshot must clearly show the browser output. Code-only screenshots will not be accepted as execution evidence.
+Screenshot 1 — Initial Registration Form
+•	Open your registration form using Live Server.
+•	Show all form fields and the Submit button.
+•	Ensure your student name or roll number is visible in a small heading on the webpage.
+Screenshot 2 — Multiple Validation Errors
+•	Submit the completely empty form.
+•	Capture the webpage showing all applicable red validation messages.
+•	At least four different validation errors must be visible.
+Screenshot 3 — Specific Validation Errors
+•	Enter an invalid email.
+•	Enter a password shorter than 8 characters.
+•	Enter mismatched passwords.
+•	Capture the resulting validation messages.
+Screenshot 4 — Dynamic Event Handling
+•	Type your name and show the live character counter.
+•	Change the degree program and show the dynamically updated selection.
+•	Capture both features in one screenshot if possible.
+Screenshot 5 — Successful Registration 
+•	Enter valid information in every field.
+•	Check the Terms and Conditions checkbox.
+•	Submit the form.
+•	Capture the green success message and registration summary.
+Screenshot 6 — Individual Modification Challenge
+•	Demonstrate your assigned feature based on your roll number.
+•	The feature must be visible and functional in the screenshot.
+Screenshot 7 — JavaScript Code Evidence
+•	Capture your actual validate.js code in VS Code.
+•	Your code screenshot must clearly show:
+	At least two event listeners.
+	Validation functions. event.preventDefault().
+	Dynamic error/success message handling.
+	Your assigned individual feature.
